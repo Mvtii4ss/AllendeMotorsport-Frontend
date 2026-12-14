@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';
+export default function Footer(){return <footer className="footer"><div className="footer-container"><div className="footer-brand"><h3><span>ALLENDE</span>MOTORSPORT</h3><p>Potencia, precisión y confianza.</p><p><Link to="/nosotros">Nosotros</Link> · <Link to="/productos">Servicios</Link> · <Link to="/contacto">Contacto</Link></p></div><div><p>Los valores publicados corresponden a reservas de evaluación.</p><p>La reparación se cotiza por separado.</p></div></div><div className="footer-bottom">© 2026 AllendeMotorsport</div></footer>;}
